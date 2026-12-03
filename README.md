@@ -1,6 +1,6 @@
 # Elemental Daggers texture pack
 
-Textures for the six daggers (fire, frost, water, earth, wind, ender) from the Elemental Daggers
+Textures for the seven daggers (fire, frost, water, earth, wind, ender, ban) from the Elemental Daggers
 Minecraft plugin (Minecraft 1.21.11).
 
 The server sends this pack to players automatically when they join. To install it by hand,
